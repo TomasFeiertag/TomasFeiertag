@@ -1,17 +1,17 @@
 <!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0e75b6&height=200&section=header&text=Tomas%20Feiertag&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Scientist%20%7C%20NLP%20%26amp;%20LLMs%20in%20Production&descAlignY=60&descSize=20&descColor=a0c4ff&v=3" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0e75b6&height=200&section=header&text=Tomas%20Feiertag&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%7C%20NLP%20%26amp;%20LLMs%20in%20Production&descAlignY=60&descSize=20&descColor=a0c4ff&v=3" />
 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&center=true&vCenter=true&width=700&height=70&duration=3500&pause=800&lines=Building+AI+that+runs+at+scale+⚡;+300K+messages%2Fweek+in+production+🚀;NLP+%7C+LLMs+%7C+Prompt+Engineering+🧠;Turning+messy+data+into+decisions+📊;Open+to+NLP+%26+AI%2FML+Engineering+roles+🌍" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&center=true&vCenter=true&width=700&height=70&duration=3500&pause=800&lines=AI+Engineer+%7C+NLP+%26+LLMs+🧠;LLM+systems+running+in+production+🚀;Rules+first%2C+LLMs+where+they+add+value+⚡;Open+to+AI+Engineering+roles+🌍" />
 </h1>
 
 <br/>
 
 <div align="center">
 
-🏢 **Currently:** Data Scientist at **Movistar (Telefónica Hispam)** — building AI systems that process **+300K messages/week** in production  
-🔭 **Building:** hybrid NLP architectures combining rule-based classification (Regex/JSON) with LLMs, and conversational agent design for automated customer support  
-💬 **Ask me about:** Python · PySpark · Azure Databricks · SQL · Azure OpenAI · Prompt Engineering · Power BI  
+🏢 **Focus:** AI Engineer (NLP & LLMs), building LLM systems that run in production  
+🔭 **Building:** hybrid NLP pipelines that resolve the easy cases with rules and send only the ambiguous ones to an LLM  
+💬 **Ask me about:** Python · LLM APIs (OpenAI, Gemini) · Prompt Engineering · PySpark · Databricks · SQL · DuckDB  
 🌐 **English:** C1 certified (EF SET)
 
 </div>
@@ -38,6 +38,19 @@
 
 <div align="center">
 <table>
+<tr>
+<td colspan="2" valign="top">
+<h3>🔎 Negative Keyword Finder</h3>
+<p>Finds Google Ads search terms that spend without converting. Three layers: DuckDB aggregation, regex rules, and an LLM (OpenAI or Gemini) only for the ambiguous words, with JSON output validated against the input list.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenAI%20%7C%20Gemini-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
+<a href="https://github.com/TomasFeiertag/limpiador-ppc">→ View repo</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>🎵 Spotify Visual Analytics</h3>
@@ -96,7 +109,7 @@
 <td width="120" align="center"><b>Mar 2025<br/>Present</b></td>
 <td>
 <b>🟦 Data Scientist (NLP) — Movistar · Telefónica Hispam</b><br/>
-Hybrid NLP architecture (Regex/JSON + LLMs) processing <b>+300K msgs/week</b> in production. Design and iteration of conversational AI agent behavior via Prompt Engineering on Azure OpenAI. ETL pipelines in PySpark/Databricks.<br/>
+Hybrid NLP (rules + LLMs), conversational agents and data pipelines in production.<br/>
 <sub>Python · PySpark · Azure Databricks · Azure OpenAI · Prompt Engineering · GitLab CI</sub>
 </td>
 </tr>
