@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0e75b6&height=200&section=header&text=Tomas%20Feiertag&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%7C%20NLP%20%26amp;%20LLMs%20in%20Production&descAlignY=60&descSize=20&descColor=a0c4ff&v=3" />
 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&center=true&vCenter=true&width=700&height=70&duration=3500&pause=800&lines=AI+Engineer+%7C+NLP+%26+LLMs+🧠;LLM+systems+running+in+production+🚀;Rules+first%2C+LLMs+where+they+add+value+⚡;Open+to+AI+Engineering+roles+🌍" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&center=true&vCenter=true&width=700&height=70&duration=3500&pause=800&lines=AI+Engineer+%7C+NLP+%26+LLMs+🧠;LLM+systems+running+in+production+🚀;Rules+first%2C+LLMs+where+they+add+value+⚡" />
 </h1>
 
 <br/>
